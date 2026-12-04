@@ -12,6 +12,78 @@ main>section{padding:68px 0 76px;background:#fff!important}.heading{margin-botto
 @media(max-width:1050px){.navlinks{gap:12px}.navlinks.open{padding:22px;gap:18px}.navlinks a{font-size:15px}.navlinks a[aria-current="page"]:not(.join){background:none;padding:0}.navlinks a.join{color:var(--ink)}.studio-intro h1{font-size:clamp(42px,6.5vw,68px)}.showcase-slide{padding:38px 36px 78px}}
 @media(max-width:700px){.wrap{width:calc(100% - 36px)}.home-content>.wrap{width:calc(100% - 24px)}.studio-intro{padding:33px 0 32px}.studio-label{font-size:10px;letter-spacing:.03em}.studio-break{display:initial}.studio-intro h1{font-size:clamp(40px,9vw,56px)}.studio-intro p:not(.studio-label){font-size:16px;max-width:300px;margin:auto}.showcase-heading{padding:0 6px;align-items:start;gap:12px}.showcase-heading h2{font-size:23px;line-height:1.15}.showcase-heading h2 span{display:none}.showcase-heading .studio-link{font-size:13px}.showcase{border-radius:20px}.showcase-slide{grid-template-columns:1fr;padding:29px 24px 77px;min-height:0;gap:12px;text-align:center}.showcase-title{font-size:clamp(39px,9vw,60px)}.showcase-description{font-size:17px;max-width:100%;margin:auto}.showcase-actions{justify-content:center;margin-top:19px;gap:12px}.showcase-art{display:grid;min-height:155px;aspect-ratio:1.9;max-height:190px;width:100%}.studio-motif{width:62%;height:90%;transform:rotate(-13deg) scale(.78)}.studio-art-caption{bottom:1px}.showcase-controls{left:19px;right:19px;bottom:16px}.showcase-controls>button{width:40px;height:40px}.home-quick{grid-template-columns:1fr;gap:12px;margin-top:13px}.home-quick-card{min-height:175px;padding:26px;border-radius:20px}.home-quick-card h3{font-size:30px}.home-panel.home-calendar{padding:19px 21px}.home-calendar .home-panel-head h2{font-size:20px}main>section{padding:40px 0 55px}.heading h2{font-size:40px}.foot .wrap{gap:6px}}
 @media(prefers-reduced-motion:no-preference){.showcase-body{animation:studioAppear .35s ease-out both}@keyframes studioAppear{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:translateY(0)}}}
+
+/* Ver.4.1 — viewport-aware home composition. No fixed clipping of content. */
+#home{--fold-gap:12px}
+#home .studio-intro{padding:clamp(14px,3.1svh,32px) 0 clamp(12px,2.6svh,26px)}
+#home .studio-label{font-size:12px;line-height:1.35;margin:0 0 8px;font-weight:600}
+#home .studio-intro h1{font-size:clamp(38px,4.6vw,64px);line-height:1.05;margin:0 auto 9px;letter-spacing:-.057em}
+#home .studio-intro p:not(.studio-label){font-size:clamp(15px,1.55vw,19px);line-height:1.4}
+#home .studio-intro .studio-link{margin-top:9px;font-size:15px;line-height:1.4}
+#home .showcase-heading{margin-bottom:12px;gap:10px;padding:0 6px;align-items:center}
+#home .showcase-heading h2{font-size:clamp(23px,2.6vw,32px);line-height:1.15}
+#home .showcase-heading .studio-link{font-size:14px;white-space:nowrap}
+#home .showcase{--banner-height:clamp(310px,50svh,520px);border-radius:24px}
+#home .showcase-slide{min-height:var(--banner-height);padding:clamp(22px,3.3svh,40px) clamp(26px,4vw,58px) 70px;grid-template-columns:minmax(0,1.12fr) minmax(0,.88fr);gap:22px;align-items:center}
+#home .showcase-body{min-width:0;padding:0}
+#home .showcase-kicker{font-size:clamp(17px,1.65vw,22px);line-height:1.25;font-weight:750;letter-spacing:.015em;color:#44444a;margin:0 0 13px}
+#home .theme-drift .showcase-kicker{color:#bddcf2}
+#home .showcase-title{font-size:clamp(43px,5.1vw,72px);line-height:1.04;margin-bottom:12px;overflow-wrap:normal}
+#home .showcase-description{font-size:clamp(16px,1.65vw,22px);line-height:1.38;max-width:34ch}
+#home .showcase-actions{margin-top:19px;gap:12px}
+#home .showcase-cta,#home .showcase-secondary{font-size:14px;line-height:1.25}
+#home .showcase-cta{padding:11px 18px}
+#home .showcase-art{min-height:0;width:100%;height:clamp(150px,28svh,285px);max-height:none;aspect-ratio:auto;overflow:visible}
+#home .studio-motif{width:82%;height:82%;max-width:340px}
+#home .showcase-controls{bottom:14px;left:24px;right:24px}
+#home .showcase-controls>button{width:42px;height:42px}
+@media(min-width:701px) and (max-height:760px){
+ #home .studio-intro{padding:15px 0 14px}
+ #home .studio-intro h1{font-size:clamp(36px,4vw,52px);margin-bottom:6px}
+ #home .studio-label{margin-bottom:5px}
+ #home .studio-intro .studio-link{margin-top:5px}
+ #home .showcase-heading{margin-bottom:9px}
+ #home .showcase{--banner-height:clamp(275px,48svh,385px)}
+ #home .showcase-slide{padding-top:22px;padding-bottom:64px;gap:18px}
+ #home .showcase-title{font-size:clamp(40px,4.5vw,62px);margin-bottom:9px}
+ #home .showcase-kicker{margin-bottom:9px}
+ #home .showcase-description{font-size:clamp(15px,1.5vw,19px)}
+ #home .showcase-actions{margin-top:13px}
+ #home .showcase-art{height:clamp(140px,25svh,230px)}
+}
+@media(max-width:700px){
+ #home .studio-intro{padding:19px 0 18px}
+ #home .studio-intro .wrap{width:calc(100% - 34px)}
+ #home .studio-label{font-size:10px;margin-bottom:6px}
+ #home .studio-intro h1{font-size:clamp(33px,8.3vw,46px);margin-bottom:7px}
+ #home .studio-intro p:not(.studio-label){font-size:14px;max-width:340px}
+ #home .studio-intro .studio-link{margin-top:7px;font-size:13px}
+ #home .showcase-heading h2{font-size:22px}
+ #home .showcase-heading .studio-link{font-size:13px}
+ #home .showcase-heading{margin-bottom:9px}
+ #home .showcase{--banner-height:0px;border-radius:20px}
+ #home .showcase-slide{grid-template-columns:1fr;padding:22px 18px 62px;gap:8px;min-height:0;text-align:center}
+ #home .showcase-kicker{font-size:17px;margin-bottom:8px;line-height:1.2}
+ #home .showcase-title{font-size:clamp(36px,8.9vw,53px);margin-bottom:8px;line-height:1.04}
+ #home .showcase-description{font-size:15px;line-height:1.35;max-width:36ch;margin:auto}
+ #home .showcase-actions{margin-top:13px;gap:10px}
+ #home .showcase-cta{padding:9px 15px;font-size:13px}
+ #home .showcase-secondary{font-size:13px;padding:6px 0}
+ #home .showcase-art{height:clamp(92px,16svh,145px);min-height:0;max-height:none;margin-top:0}
+ #home .studio-motif{width:54%;height:100%;max-width:210px;transform:rotate(-13deg) scale(.59)}
+ #home .studio-art-caption{font-size:9px}
+ #home .showcase-controls{bottom:12px;left:17px;right:17px}
+ #home .showcase-controls>button{width:38px;height:38px}
+}
+@media(max-width:700px) and (max-height:690px){
+ #home .studio-intro{padding:12px 0}
+ #home .studio-intro h1{font-size:clamp(30px,7.7vw,39px)}
+ #home .showcase-slide{padding-top:17px;padding-bottom:58px;gap:6px}
+ #home .showcase-art{height:83px}
+ #home .showcase-title{font-size:35px}
+ #home .showcase-description{font-size:14px}
+ #home .showcase-kicker{font-size:16px}
+}
 </style></head><body><a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap"><a class="brand" href="#home" aria-label="MILAB home"><div><strong>MILAB</strong><small>YONSEI UNIVERSITY</small></div></a><button class="menubtn" aria-expanded="false" aria-controls="navlinks">Menu</button><nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#home">Home</a><a href="#research">Research</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">Notice &amp; News</a><a href="#software">Software</a><a href="#gallery">Gallery</a><a href="#calendar">Calendar</a><a class="join" href="#contact">Contact</a></nav></div></header>
 <main id="main"><div id="home" class="page-view"><div class="studio-intro"><div class="wrap"><p class="studio-label">Medical Imaging Artificial Intelligence Laboratory</p><h1>Better imaging.<br class="studio-break"> Deeper insights.</h1><p>Advancing MRI and artificial intelligence for better healthcare.</p><a href="#research" class="studio-link">Explore our research <span aria-hidden="true">›</span></a></div></div><section class="home-content"><div class="wrap"><div class="showcase-heading"><div><h2>Highlights.<span> Ideas in action.</span></h2></div><a class="studio-link" href="#news">All news <span aria-hidden="true">›</span></a></div><section class="showcase" id="home-showcase" aria-label="Research highlights" aria-roledescription="carousel"><div id="showcase-slide" class="showcase-slide" aria-live="polite"></div><div class="showcase-controls"><button id="showcase-prev" type="button" aria-label="Previous highlight">←</button><div id="showcase-dots" class="showcase-dots"></div><span id="showcase-count" class="showcase-count"></span><button id="showcase-next" type="button" aria-label="Next highlight">→</button></div></section><div class="home-quick"><a class="home-quick-card" href="#research"><span class="quick-kicker">Research</span><h3>See things differently.</h3><p>Imaging physics, AI and clinical applications.</p><span class="studio-link">Our research ›</span></a><a class="home-quick-card" href="#contact"><span class="quick-kicker">Opportunities</span><h3>Make what’s next.</h3><p>Graduate research and undergraduate internships.</p><span class="studio-link">Join MILAB ›</span></a></div><div class="home-panel home-calendar"><div class="home-panel-head"><h2>Lab Calendar</h2><a class="more" href="#calendar">Calendar →</a></div><div class="calendar-panel" data-calendar-panel><div class="calendar-pending"><div><p>Seminars, meetings and lab events. Calendar connection pending.</p></div></div></div></div></div></section></div><section id="research"><div class="wrap"><div class="heading"><div><p class="eyebrow">01 / What we do</p><h2>Research Area</h2><p>Medical imaging science and clinical applications.</p></div><a class="more" href="#projects">Research projects ↓</a></div><div class="cards research-two"><article class="research-card"><img class="research-image" src="assets/research/c0201_1.jpg" alt="Imaging research" onerror="this.hidden=true"><h3>Medical “IMAGING”</h3><p>Signal processing, deep learning and electromagnetics.</p></article><article class="research-card"><img class="research-image" src="assets/research/c0201_2.jpg" alt="Medical applications research" onerror="this.hidden=true"><h3>“MEDICAL” Imaging</h3><p>Clinical applications and collaboration with clinicians.</p></article></div><div class="subsection" id="research-details"><h2>Research Details</h2><div class="cards research-two"><article class="soft"><img class="research-image" src="assets/research/research1.png" alt="Research details, figure 1" onerror="this.hidden=true"><h3>Imaging methods</h3><p>MRI acquisition, reconstruction, signal processing and deep learning.</p></article><article class="soft"><img class="research-image" src="assets/research/research2.png" alt="Research details, figure 2" onerror="this.hidden=true"><h3>Medical applications</h3><p>Clinical MRI research and translation.</p></article></div></div><div class="subsection" id="projects"><h2>Projects</h2><div class="cards"><article class="soft"><img class="research-image" src="assets/research/proj_1.png" alt="Project 1" onerror="this.hidden=true"><h3>Multiscale cerebrovascular imaging</h3><p lang="ko">다중스케일 뇌혈관 구조 및 기능의 영상 기법을 통한 치매 관련 혈관성 질환의 진단 지표 개발</p></article><article class="soft"><img class="research-image" src="assets/research/proj_2.png" alt="Project 2" onerror="this.hidden=true"><h3>MR signal phenotypes</h3><p lang="ko">자기 공명 신호 표현형을 통한 신개념 의료영상 기법 연구</p></article><article class="soft"><img class="research-image" src="assets/research/proj_3.png" alt="Project 3" onerror="this.hidden=true"><h3>Noninvasive 2-HG detection</h3><p lang="ko">뇌종양(신경교종)의 진단 및 예후평가를 위한 2-HG 대사체의 비침습적 검출 기술 개발</p></article></div></div></div></section>
