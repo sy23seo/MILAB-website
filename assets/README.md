@@ -8,8 +8,8 @@
 | [research](research/) | 연구 분야·프로젝트 이미지 | 7 |
 | [people](people/) | 프로필 이미지 | 62 |
 | [publications](publications/) | 논문 이미지 | 27 |
-| [theses](theses/) | 학위논문 PDF | 36 |
-| [gallery](gallery/) | 행사 사진 | 14개 행사 폴더 |
+| [theses](theses/) | 학위논문 공개 PDF 링크 | 36 |
+| [gallery](gallery/) | 행사 사진 | 120개 행사, 원본 375장 |
 
 ## 업로드 방법
 
@@ -18,4 +18,4 @@
 3. Commit changes를 선택합니다.
 4. GitHub Pages 배포 완료 후 확인합니다.
 
-프로필·연구·논문·Contact 이미지는 이름이 맞으면 기존 코드에서 불러옵니다. Gallery 사진은 행사별 업로드 후 파일명 등록, 학위논문 PDF는 링크 활성화 작업이 별도로 필요합니다. 사진 원본은 아직 확보되지 않은 상태입니다. 게시 가능한 공개 자료만 업로드하세요.
+프로필·연구·논문·Contact 이미지는 이름이 맞으면 기존 코드에서 불러옵니다. Gallery 원본과 미리보기는 행사별로 등록하며, 학위논문 PDF는 People 페이지에서 기존 공개 주소로 연결합니다. 게시 가능한 공개 자료만 업로드하세요.
