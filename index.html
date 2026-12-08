@@ -631,6 +631,102 @@ button,input,select,textarea {font-family:inherit}
   #news .updates-tabs a,#calendar .calendar-tabs a {font-size:var(--type-body)}
   #contact.contact-editorial .campus-figure figcaption {overflow-wrap:anywhere}
 }
+
+/* MILAB highlight and portrait refinement — image-first research and consistent people cards. */
+#home .home-content > .wrap {width:min(1520px,calc(100% - 48px))}
+#home .showcase-heading h2 {color:var(--text-primary)}
+#home .showcase-heading h2 span {color:#707078;font-weight:500}
+#home .showcase {--banner-height:clamp(460px,64svh,720px)}
+#home .showcase-slide {
+  grid-template-columns:minmax(0,.34fr) minmax(0,.66fr);
+  align-items:center;gap:clamp(20px,2.4vw,38px);
+  padding:clamp(28px,3.5vw,52px) clamp(22px,3vw,44px) 76px;
+  min-height:var(--banner-height);
+}
+#home .showcase-body {min-width:0}
+#home .showcase-title {font-size:clamp(38px,4.1vw,64px);overflow-wrap:normal;line-height:1.07}
+#home .showcase-art {
+  display:grid;width:100%;height:auto;min-height:0;max-height:none;
+  aspect-ratio:1.65;align-self:center;position:relative;
+}
+#home .showcase-image {
+  position:absolute;inset:0;width:100%;height:100%;
+  object-fit:contain;object-position:center;background:transparent;
+  border-radius:6px;filter:drop-shadow(0 6px 12px #192b4214)
+}
+#home .studio-motif {max-width:520px;width:85%;height:85%}
+#home .showcase-slide.theme-drift {
+  background:radial-gradient(ellipse at 75% 45%,#fafafd 0%,#f0eff6 52%,#e7e9f1 100%);
+  color:var(--text-primary);
+}
+#home .theme-drift .showcase-kicker {color:#51566b}
+#home .theme-drift .showcase-description,
+#home .theme-drift .showcase-body .showcase-authors,
+#home .theme-drift .studio-art-caption {color:var(--text-secondary)}
+#home .theme-drift .showcase-authors .pub-lab-author {color:#245d9c}
+#home .theme-drift .showcase-secondary {color:#0066cc!important}
+#home .theme-drift .studio-layer {
+  background:linear-gradient(135deg,#f2f5ff,#9daed0aa,#c0cbe3);
+  border-color:#b4bed5;box-shadow:inset 0 0 24px #ffffff80,0 5px 8px #25365326;
+}
+#home .showcase[data-active-theme=drift] .showcase-dot {background:#a3a6b1}
+#home .showcase[data-active-theme=drift] .showcase-dot.active {background:#0066cc}
+#home .showcase[data-active-theme=drift] .showcase-count {background:#ffffffd9;color:var(--text-secondary)}
+/* Portraits: one consistent 6:5 image window, matched to the current students' source images.
+   Cover fills the frame without distorting the image; upper-middle framing protects faces
+   in taller photographs. Source files and profile links remain untouched. */
+#people .member-grid {
+  grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(16px,2vw,24px);align-items:stretch
+}
+#people .member-card {display:flex;flex-direction:column;min-width:0;padding:clamp(12px,1.4vw,18px)}
+#people .member-card .person-photo {
+  width:100%;height:auto;aspect-ratio:6/5;min-height:0;
+  margin:0 0 15px;border-radius:12px;background:#e7e9ed;overflow:hidden;
+}
+#people .member-card .person-photo img {
+  width:100%;height:100%;object-fit:cover;object-position:50% 30%;
+  background:#e7e9ed;
+}
+#people .member-card .person-photo .initials {width:64px;height:64px;font-size:24px}
+#people .member-card a.profile-photo-link {width:100%;display:block;margin:0}
+#people .member-card a.profile-website {margin-top:auto;padding:10px 13px}
+#people .member-card a.person-email {margin-bottom:12px;overflow-wrap:anywhere}
+#people .member-card h3 {margin-top:0}
+#people #advisor {grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,3vw,38px)}
+#people #advisor .advisor-photo {width:100%;height:auto;aspect-ratio:1;border-radius:14px;margin:0}
+#people #advisor .advisor-photo img {object-fit:cover;object-position:50% 30%}
+@media(max-width:1000px) {
+  #home .showcase-slide {grid-template-columns:minmax(0,.37fr) minmax(0,.63fr);padding-inline:22px;gap:18px}
+  #home .showcase-title {font-size:clamp(34px,4.1vw,48px)}
+}
+@media(max-width:900px) {
+  #home .showcase {--banner-height:0px}
+  #home .showcase-slide {grid-template-columns:minmax(0,1fr);padding:26px 24px 68px;gap:22px;text-align:center}
+  #home .showcase-body {width:100%}
+  #home .showcase-title {font-size:clamp(36px,6.5vw,56px)}
+  #home .showcase-description,#home .showcase-body .showcase-authors {margin-inline:auto;max-width:52ch}
+  #home .showcase-actions {justify-content:center;flex-wrap:wrap}
+  #home .showcase-art {aspect-ratio:1.65;height:auto;width:100%;max-width:760px;justify-self:center}
+  #people .member-grid {grid-template-columns:repeat(2,minmax(0,1fr))}
+}
+@media(max-width:700px) {
+  #home .home-content > .wrap {width:calc(100% - 24px)}
+  #home .showcase-slide {padding:22px 12px 65px;gap:17px}
+  #home .showcase-body {padding-inline:6px}
+  #home .showcase-heading h2 span {display:inline}
+  #home .showcase-heading h2 {font-size:clamp(21px,5vw,26px)}
+  #home .showcase-heading .studio-link {white-space:nowrap}
+  #home .studio-motif {max-width:300px;transform:rotate(-13deg) scale(.84)}
+  #people #advisor {grid-template-columns:minmax(0,180px) minmax(0,1fr);gap:16px}
+}
+@media(max-width:520px) {
+  #people .member-grid {grid-template-columns:minmax(0,1fr);gap:16px}
+  #people .member-card {padding:14px}
+  #people #advisor {grid-template-columns:minmax(0,1fr)}
+  #people #advisor .advisor-photo {max-width:260px}
+  #home .showcase-heading {align-items:baseline;gap:8px}
+}
+
 </style></head><body><a class="skip" href="#main">Skip to content</a>
 <header class="nav"><div class="wrap"><a class="brand" href="#home" aria-label="MILAB home"><div><strong>MILAB</strong><small>YONSEI UNIVERSITY</small></div></a><button class="menubtn" aria-expanded="false" aria-controls="navlinks">Menu</button><nav class="navlinks" id="navlinks" aria-label="Main navigation"><a href="#home">Home</a><a href="#research">Research</a><a href="#people">People</a><a href="#publications">Publications</a><a href="#news">Notice &amp; News</a><a href="#software">Software</a><a href="#gallery">Gallery</a><a href="#calendar">Calendar</a><a class="join" href="#contact">Contact</a></nav></div></header>
 <main id="main"><div id="home" class="page-view"><div class="studio-intro"><div class="wrap"><p class="studio-label">Medical Imaging Artificial Intelligence Laboratory</p><h1>Better imaging.<br class="studio-break"> Deeper insights.</h1><p>Advancing MRI and artificial intelligence for better healthcare.</p><a href="#research" class="studio-link">Explore our research <span aria-hidden="true">›</span></a></div></div><section class="home-content"><div class="wrap"><div class="showcase-heading"><div><h2>Highlights.<span> Ideas in action.</span></h2></div><a class="studio-link" href="#news">All news <span aria-hidden="true">›</span></a></div><section class="showcase" id="home-showcase" aria-label="Research highlights" aria-roledescription="carousel"><div id="showcase-slide" class="showcase-slide" aria-live="polite"></div><div class="showcase-controls"><button id="showcase-prev" type="button" aria-label="Previous highlight">←</button><div id="showcase-dots" class="showcase-dots"></div><span id="showcase-count" class="showcase-count"></span><button id="showcase-next" type="button" aria-label="Next highlight">→</button></div></section><div class="home-quick"><section class="home-quick-section" aria-labelledby="home-research-title"><header class="home-quick-heading"><h2 id="home-research-title">Research.</h2></header><a class="home-quick-card" href="#research"><h3>See things differently.</h3><p>Imaging physics, AI and clinical applications.</p><span class="studio-link">Our research <span aria-hidden="true">›</span></span></a></section><section class="home-quick-section" aria-labelledby="home-publications-title"><header class="home-quick-heading"><h2 id="home-publications-title">Publications.</h2></header><a class="home-quick-card" href="#publications"><h3>Make what’s next.</h3><p>Explore our papers and patents.</p><span class="studio-link">View publications <span aria-hidden="true">›</span></span></a></section></div><div class="home-panel home-calendar"><div class="home-panel-head"><div class="home-schedule-heading"><h2>Schedule.</h2><div class="home-schedule-switch" role="group" aria-label="Schedule category"><button type="button" data-home-calendar="lab" aria-pressed="true">Lab</button><button type="button" data-home-calendar="conference" aria-pressed="false">Conference</button></div></div><a class="more" id="home-full-calendar" href="#calendar">Full calendar ›</a></div><div class="calendar-panel" data-calendar-panel><div class="calendar-pending"><div><p>Loading MILAB schedule…</p></div></div></div></div></div></section></div><section id="research" class="research-story"><div class="rs-intro"><div class="wrap"><p class="rs-kicker">Research at MILAB · Yonsei University</p><h2>Imaging beyond<br>what we can see.</h2><p class="rs-lead">Medical imaging science and clinical applications.</p><a class="rs-scroll" href="#research-areas">Explore our research <span aria-hidden="true">↓</span></a><div class="rs-intro-line" aria-hidden="true"></div></div></div><div id="research-areas" class="rs-narrative"><div class="rs-story-layout"><div class="rs-sticky"><div class="rs-stage" aria-label="Research visual"><div class="rs-stage-panel is-active" data-rs-panel="0" aria-hidden="false"><div class="rs-visual rs-physics"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">Medical “IMAGING”</span></div><img src="assets/research/c0201_1.jpg" alt="Imaging research" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></div><div class="rs-stage-panel" data-rs-panel="1" aria-hidden="true"><div class="rs-visual rs-clinical"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">“MEDICAL” Imaging</span></div><img src="assets/research/c0201_2.jpg" alt="Medical applications research" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></div><div class="rs-stage-panel" data-rs-panel="2" aria-hidden="true"><div class="rs-visual rs-methods"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">Imaging methods</span></div><img src="assets/research/research1.png" alt="Research details, figure 1" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></div><div class="rs-stage-panel" data-rs-panel="3" aria-hidden="true"><div class="rs-visual rs-translation"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">Medical applications</span></div><img src="assets/research/research2.png" alt="Research details, figure 2" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></div><div class="rs-progress" aria-hidden="true"><span data-rs-dot="0" class="is-active"></span><span data-rs-dot="1"></span><span data-rs-dot="2"></span><span data-rs-dot="3"></span><span class="rs-progress-count" id="rs-count">01 / 04</span></div></div></div><div class="rs-steps"><article class="rs-step is-active" data-rs-step="0"><p class="rs-kicker">01 — Imaging science</p><h3>Rethinking medical imaging.</h3><p class="rs-original-label">Medical “IMAGING”</p><p class="rs-description">Signal processing, deep learning and electromagnetics.</p><div class="rs-inline-visual"><div class="rs-visual rs-physics"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">Medical “IMAGING”</span></div><img src="assets/research/c0201_1.jpg" alt="Imaging research" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></div></article><article class="rs-step" data-rs-step="1"><p class="rs-kicker">02 — Clinical applications</p><h3>From science to medicine.</h3><p class="rs-original-label">“MEDICAL” Imaging</p><p class="rs-description">Clinical applications and collaboration with clinicians.</p><div class="rs-inline-visual"><div class="rs-visual rs-clinical"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">“MEDICAL” Imaging</span></div><img src="assets/research/c0201_2.jpg" alt="Medical applications research" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></div></article><article class="rs-step" data-rs-step="2" id="research-details"><p class="rs-kicker">03 — Imaging methods</p><h3>Beyond conventional imaging.</h3><p class="rs-original-label">Imaging methods</p><p class="rs-description">MRI acquisition, reconstruction, signal processing and deep learning.</p><div class="rs-inline-visual"><div class="rs-visual rs-methods"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">Imaging methods</span></div><img src="assets/research/research1.png" alt="Research details, figure 1" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></div></article><article class="rs-step" data-rs-step="3"><p class="rs-kicker">04 — Medical applications</p><h3>Bringing research into practice.</h3><p class="rs-original-label">Medical applications</p><p class="rs-description">Clinical MRI research and translation.</p><div class="rs-inline-visual"><div class="rs-visual rs-translation"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">Medical applications</span></div><img src="assets/research/research2.png" alt="Research details, figure 2" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></div></article></div></div></div><div id="projects" class="rs-projects"><div class="wrap"><div class="rs-project-intro rs-reveal"><p class="rs-kicker">Research projects</p><h2>Exploring<br>what’s next.</h2><p>Three research projects in medical imaging.</p></div><article class="rs-project rs-reveal "><div class="rs-project-copy"><p class="rs-kicker">Project 01</p><h3>Multiscale cerebrovascular imaging</h3><p lang="ko">다중스케일 뇌혈관 구조 및 기능의 영상 기법을 통한 치매 관련 혈관성 질환의 진단 지표 개발</p></div><div class="rs-visual rs-vessels"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">Multiscale cerebrovascular imaging</span></div><img src="assets/research/proj_1.png" alt="Multiscale cerebrovascular imaging" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></article><article class="rs-project rs-reveal rs-project-reverse"><div class="rs-project-copy"><p class="rs-kicker">Project 02</p><h3>MR signal phenotypes</h3><p lang="ko">자기 공명 신호 표현형을 통한 신개념 의료영상 기법 연구</p></div><div class="rs-visual rs-signals"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">MR signal phenotypes</span></div><img src="assets/research/proj_2.png" alt="MR signal phenotypes" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></article><article class="rs-project rs-reveal "><div class="rs-project-copy"><p class="rs-kicker">Project 03</p><h3>Noninvasive 2-HG detection</h3><p lang="ko">뇌종양(신경교종)의 진단 및 예후평가를 위한 2-HG 대사체의 비침습적 검출 기술 개발</p></div><div class="rs-visual rs-metabolite"><div class="rs-art" aria-hidden="true"><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><div class="rs-orbit"></div><span class="rs-art-name">Noninvasive 2-HG detection</span></div><img src="assets/research/proj_3.png" alt="Noninvasive 2-HG detection" loading="lazy" onerror="this.hidden=true" onload="this.parentElement.classList.add('has-research-image')"><span class="rs-image-caption">Conceptual visual · original research image pending</span></div></article><div class="rs-end rs-reveal"><h2>Discover the science.</h2><p>Explore the publications and software developed at MILAB.</p><div><a href="#publications">Publications <span aria-hidden="true">›</span></a><a href="#software">Software <span aria-hidden="true">›</span></a></div></div></div></div></section>
