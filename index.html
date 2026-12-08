@@ -1356,7 +1356,7 @@ function renderHome(){
  let touch=null;stage.addEventListener('touchstart',e=>{touch={x:e.changedTouches[0].clientX,y:e.changedTouches[0].clientY}},{passive:true});stage.addEventListener('touchend',e=>{if(!touch)return;const dx=e.changedTouches[0].clientX-touch.x,dy=e.changedTouches[0].clientY-touch.y;touch=null;if(Math.abs(dx)>50&&Math.abs(dx)>Math.abs(dy)*1.3){const d=dx<0?1:-1;go(current+d,d)}},{passive:true});stage.addEventListener('touchcancel',()=>{touch=null},{passive:true});
  place(1,false);updateControls();
 
- // Automatic carousel: no extra controls, advance every three seconds.
+ // Automatic carousel: no extra controls, advance every five seconds.
  let autoTimer=0;
  count.setAttribute('aria-live','off');
  function scheduleAutoplay(){
@@ -1368,7 +1368,7 @@ function renderHome(){
    const keyboardReading=track.contains(document.activeElement)&&document.activeElement.matches(':focus-visible');
    if(visible&&!moving&&!keyboardReading)go(current+1,1);
    scheduleAutoplay();
-  },3000);
+  },5000);
  }
  carousel.addEventListener('click',scheduleAutoplay);
  carousel.addEventListener('touchend',scheduleAutoplay,{passive:true});
