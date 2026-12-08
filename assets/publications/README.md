@@ -2,11 +2,13 @@
 
 Publications의 PDF 링크는 제목·저자·연도를 확인한 공개 논문 또는 프리프린트에 연결합니다. 논문별 기존 출판사 및 DOI 링크도 계속 이용할 수 있습니다.
 
-파일명(대소문자와 확장자 포함)을 정확히 맞춰 이 폴더에 올려 주세요. README.md는 유지해도 홈페이지에 표시되지 않습니다.
+[기존 연구실 Publications](https://kimchi.yonsei.ac.kr/default/03/01.php)에 공개된 대표 이미지 29개를 제목과 대조해 원본 그대로 옮겼습니다.
 
 | 파일명 | 논문 제목 |
 | --- | --- |
 | 140.png | MIGS: Moving-Image-Guided Synthesis for Robust Multi-Sequence MRI Alignment under Acquisition Mismatch and Image Corruptions |
+| 141.jpg | Coarse-to-Fine Meta-reweighting with Dynamic Retrieval for Adult-to-Pediatric Domain Adaptation in Tumor Segmentation |
+| 140_.jpg | Deformation-informed unsupervised reference-augmented synthesis for CT alignment from misaligned CBCT–CT pairs in head-and-neck radiotherapy |
 | 138.jpg | Sleep duration associations with CSF-tissue coupling flexibility and circadian synchronization: an observational study of glymphatic-related dynamics |
 | con_005.jpg | DRIFT: Difficulty-aware Rectified Flows for Through-plane MRI Super-Resolution |
 | 137.jpg | Zero-Shot Deep Anti-Aliasing Prior for Residual Artifact Suppression in non-Cartesian k-space MRI |
