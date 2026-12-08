@@ -6,7 +6,7 @@
 | --- | --- | --- |
 | [contact](contact/) | 캠퍼스 일러스트 | 1 |
 | [research](research/) | 연구 분야·프로젝트 이미지 | 7 |
-| [people](people/) | 프로필 이미지 | 62 |
+| [people](people/) | 공개 프로필 원본 | 62 |
 | [publications](publications/) | 논문 이미지 | 27 |
 | [theses](theses/) | 학위논문 공개 PDF 링크 | 36 |
 | [gallery](gallery/) | 행사 사진 | 120개 행사, 원본 375장 |
