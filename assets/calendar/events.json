@@ -1,17 +1,9 @@
 {
   "schema": 1,
   "timezone": "Asia/Seoul",
-  "windowStart": "2025-12-09",
-  "windowEnd": "2028-06-12",
+  "windowStart": "2025-12-10",
+  "windowEnd": "2028-06-13",
   "events": [
-    {
-      "title": "전자기학 D603",
-      "allDay": false,
-      "start": "2025-12-09T14:00:00+09:00",
-      "end": "2025-12-09T16:00:00+09:00",
-      "startDay": "2025-12-09",
-      "endDay": "2025-12-09"
-    },
     {
       "title": "MR 1 (EMPT) mtg (2:30-5:00)",
       "allDay": true,
@@ -1085,5 +1077,5 @@
       "endDay": "2027-05-13"
     }
   ],
-  "updatedAt": "2026-12-09T23:27:20.198163+00:00"
+  "updatedAt": "2026-12-11T08:04:35.665894+00:00"
 }
