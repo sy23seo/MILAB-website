@@ -1,17 +1,9 @@
 {
   "schema": 1,
   "timezone": "Asia/Seoul",
-  "windowStart": "2025-12-10",
-  "windowEnd": "2028-06-13",
+  "windowStart": "2025-12-11",
+  "windowEnd": "2028-06-14",
   "events": [
-    {
-      "title": "MR 1 (EMPT) mtg (2:30-5:00)",
-      "allDay": true,
-      "start": "2025-12-10",
-      "end": "2025-12-11",
-      "startDay": "2025-12-10",
-      "endDay": "2025-12-10"
-    },
     {
       "title": "MR 2 (advanced neuro + glymphatics) mtg (10:00-12:00)",
       "allDay": true,
@@ -1077,5 +1069,5 @@
       "endDay": "2027-05-13"
     }
   ],
-  "updatedAt": "2026-12-11T08:04:35.665894+00:00"
+  "updatedAt": "2026-12-12T01:30:40.857757+00:00"
 }
