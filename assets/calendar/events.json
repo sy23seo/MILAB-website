@@ -1,33 +1,9 @@
 {
   "schema": 1,
   "timezone": "Asia/Seoul",
-  "windowStart": "2025-12-12",
-  "windowEnd": "2028-06-15",
+  "windowStart": "2025-12-13",
+  "windowEnd": "2028-06-16",
   "events": [
-    {
-      "title": "MR 2 (advanced neuro + glymphatics) mtg (10:00-12:00)",
-      "allDay": true,
-      "start": "2025-12-12",
-      "end": "2025-12-13",
-      "startDay": "2025-12-12",
-      "endDay": "2025-12-12"
-    },
-    {
-      "title": "박찬희, 백종윤 종심",
-      "allDay": false,
-      "start": "2025-12-12T15:00:00+09:00",
-      "end": "2025-12-12T16:00:00+09:00",
-      "startDay": "2025-12-12",
-      "endDay": "2025-12-12"
-    },
-    {
-      "title": "김준호 종심 C616",
-      "allDay": false,
-      "start": "2025-12-12T16:00:00+09:00",
-      "end": "2025-12-12T17:00:00+09:00",
-      "startDay": "2025-12-12",
-      "endDay": "2025-12-12"
-    },
     {
       "title": "OHBM 2026 deadline",
       "allDay": true,
@@ -1069,5 +1045,5 @@
       "endDay": "2027-05-13"
     }
   ],
-  "updatedAt": "2026-12-12T16:53:11.081610+00:00"
+  "updatedAt": "2026-12-13T23:45:38.656716+00:00"
 }
