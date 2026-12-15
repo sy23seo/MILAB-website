@@ -1,8 +1,8 @@
 {
   "schema": 1,
   "timezone": "Asia/Seoul",
-  "windowStart": "2025-12-13",
-  "windowEnd": "2028-06-16",
+  "windowStart": "2025-12-14",
+  "windowEnd": "2028-06-17",
   "events": [
     {
       "title": "OHBM 2026 deadline",
@@ -1045,5 +1045,5 @@
       "endDay": "2027-05-13"
     }
   ],
-  "updatedAt": "2026-12-13T23:45:38.656716+00:00"
+  "updatedAt": "2026-12-15T11:25:55.201204+00:00"
 }
