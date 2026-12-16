@@ -1,17 +1,9 @@
 {
   "schema": 1,
   "timezone": "Asia/Seoul",
-  "windowStart": "2025-12-15",
-  "windowEnd": "2028-06-18",
+  "windowStart": "2025-12-16",
+  "windowEnd": "2028-06-19",
   "events": [
-    {
-      "title": "OHBM 2026 deadline",
-      "allDay": true,
-      "start": "2025-12-15",
-      "end": "2025-12-16",
-      "startDay": "2025-12-15",
-      "endDay": "2025-12-15"
-    },
     {
       "title": "전자기학 D603",
       "allDay": false,
@@ -1045,5 +1037,5 @@
       "endDay": "2027-05-13"
     }
   ],
-  "updatedAt": "2026-12-16T05:55:56.073394+00:00"
+  "updatedAt": "2026-12-16T17:12:31.339806+00:00"
 }
