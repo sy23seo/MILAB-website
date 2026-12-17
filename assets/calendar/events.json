@@ -1,17 +1,9 @@
 {
   "schema": 1,
   "timezone": "Asia/Seoul",
-  "windowStart": "2025-12-16",
-  "windowEnd": "2028-06-19",
+  "windowStart": "2025-12-17",
+  "windowEnd": "2028-06-20",
   "events": [
-    {
-      "title": "전자기학 D603",
-      "allDay": false,
-      "start": "2025-12-16T14:00:00+09:00",
-      "end": "2025-12-16T16:00:00+09:00",
-      "startDay": "2025-12-16",
-      "endDay": "2025-12-16"
-    },
     {
       "title": "DL 1 (physics coupled AI) mtg (2:00-5:00)",
       "allDay": true,
@@ -1045,5 +1037,5 @@
       "endDay": "2027-05-13"
     }
   ],
-  "updatedAt": "2026-12-17T05:49:33.751802+00:00"
+  "updatedAt": "2026-12-17T18:59:51.035831+00:00"
 }
