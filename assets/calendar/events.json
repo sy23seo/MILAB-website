@@ -1,17 +1,9 @@
 {
   "schema": 1,
   "timezone": "Asia/Seoul",
-  "windowStart": "2025-12-18",
-  "windowEnd": "2028-06-21",
+  "windowStart": "2025-12-19",
+  "windowEnd": "2028-06-22",
   "events": [
-    {
-      "title": "김호준 mtg",
-      "allDay": false,
-      "start": "2025-12-18T15:00:00+09:00",
-      "end": "2025-12-18T16:00:00+09:00",
-      "startDay": "2025-12-18",
-      "endDay": "2025-12-18"
-    },
     {
       "title": "DL 2 (imaging software) mtg  (2:30-5:00)",
       "allDay": true,
@@ -1037,5 +1029,5 @@
       "endDay": "2027-05-13"
     }
   ],
-  "updatedAt": "2026-12-18T18:52:42.419539+00:00"
+  "updatedAt": "2026-12-19T17:01:38.569093+00:00"
 }
