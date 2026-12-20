@@ -1,17 +1,9 @@
 {
   "schema": 1,
   "timezone": "Asia/Seoul",
-  "windowStart": "2025-12-19",
-  "windowEnd": "2028-06-22",
+  "windowStart": "2025-12-20",
+  "windowEnd": "2028-06-23",
   "events": [
-    {
-      "title": "DL 2 (imaging software) mtg  (2:30-5:00)",
-      "allDay": true,
-      "start": "2025-12-19",
-      "end": "2025-12-20",
-      "startDay": "2025-12-19",
-      "endDay": "2025-12-19"
-    },
     {
       "title": "개인면담(3-5; 손가영, 김준호, 박찬희)",
       "allDay": true,
@@ -1029,5 +1021,5 @@
       "endDay": "2027-05-13"
     }
   ],
-  "updatedAt": "2026-12-19T17:01:38.569093+00:00"
+  "updatedAt": "2026-12-20T20:03:30.860552+00:00"
 }
